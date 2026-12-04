@@ -1,26 +1,130 @@
-body{
-  padding: 50px;
+.header {
+  display: grid;
+  grid-template-columns: repeat(4, 1fg);
+  grid-template-areas: "header-menu header-menu header-logo address-header";
+  font-size: 18px;
+  padding: 92px 50px 96px 50px;
 }
-.header{
-display: flex;
-}
-.main{
 
+.header-menu{
+  grid-area: "header-menu";
 }
-.cover{
 
+.header-logo {
+  grid-area: "header-logo";
+  width: 148px;
 }
-.lots{
+
+.address-header{
+  grid-area: "address-header";
+}
+
+.cover {
+  position: relative;
+  width: 1100px;
+  padding: 146px 50px 50px;
+  color: #fff;
+  text-transform: uppercase;
+  background-image: url(/images/cover.jpg);
+}
+
+.cover-title {
+  display: block;
+  font-weight: bold;
+  font-size: 100px;
+}
+
+.cover-title-center {
+  text-align: center;
+}
+
+.cover-title-right {
+  text-align: right;
+}
+
+.description {
   display: flex;
+  justify-content: space-between;
+  font-size: 22px;
 }
-.about{
+
+.lots {
+  margin: 180px 24px 120px;
+}
+
+.lot-list{
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  color: #fff;
+  gap: 25px;
+}
+
+.lot{
+  width: 334px;
+  height: 596px;
+  background-position: center;
+  background-color: #000;
+  background-size: 596px auto;
+}
+
+.lot-first{
+ background-image: url(/images/card-lot-01.jpg);
+}
+
+.lot-two{
+  background-image: url(/images/card-lot-02.jpg);
+}
+
+.lot-tree{
+  background-image: url(/images/card-lot-03.jpg);
+}
+
+.lot-title{
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.lot-text{
+  font-size: 20px;
+
+}
+
+.about {
   display: grid;
   grid-template-columns: 1fr 2fr;
   grid-template-rows: 1fr 1fr;
 }
-.header-img{
+
+.header-img {
   width: 100px;
 }
-.cover-img{
-  width: 1100px;
+
+.look-more {
+  display: inline-block;
+  margin: 30px 0 0 40px;
+  color: black;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fg);
+  grid-template-areas: "address-footer footer-menu socials";
+  font-size: 18px;
+  padding: 0 50px 82px 50px;
+}
+
+.address-footer{
+grid-area: "address-footer";
+}
+
+.footer-menu{
+  display: flex;
+  grid-area: "footer-menu";
+}
+
+.socials{
+  grid-area: "socials";
+  width: 48px;
 }
