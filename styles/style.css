@@ -52,6 +52,11 @@
   margin: 180px 24px 120px;
 }
 
+.lots-title{
+  font-size: 40px;
+  font-weight: bold;
+}
+
 .lot-list{
   display: flex;
   justify-content: space-around;
@@ -66,6 +71,7 @@
   background-position: center;
   background-color: #000;
   background-size: 596px auto;
+  padding: 48px 40px;
 }
 
 .lot-first{
@@ -88,7 +94,6 @@
 
 .lot-text{
   font-size: 20px;
-
 }
 
 .about {
