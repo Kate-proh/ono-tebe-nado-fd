@@ -1,12 +1,18 @@
+.title {
+  font-weight: bold;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+
 .header {
   display: grid;
   grid-template-columns: repeat(4, 1fg);
   grid-template-areas: "header-menu header-menu header-logo address-header";
-  font-size: 18px;
   padding: 92px 50px 96px 50px;
+  font-size: 18px;
 }
 
-.header-menu{
+.header-menu {
   grid-area: "header-menu";
 }
 
@@ -15,23 +21,42 @@
   width: 148px;
 }
 
-.address-header{
+.address-header {
   grid-area: "address-header";
 }
 
+.header-img {
+  width: 100px;
+}
+
 .cover {
-  position: relative;
-  width: 1100px;
-  padding: 146px 50px 50px;
+  position: relative; /*для затемнения*/
+  padding: 146px 50px 50px 50px;
   color: #fff;
   text-transform: uppercase;
+  background-color: #000;
   background-image: url(/images/cover.jpg);
+  background-size: 1100px 757px;
+}
+
+.overlay { /* Затемнение */
+  position: absolute;
+  top: 0;
+  right: 0; 
+  bottom: 0; 
+  left: 0; 
+  z-index: 0;
+  background: rgba(0, 0, 0, 0.5);
 }
 
 .cover-title {
+  position: relative; /*для затемнения*/
+  z-index: 1;         /*для затемнения*/
   display: block;
   font-weight: bold;
   font-size: 100px;
+  line-height: 115%;
+  letter-spacing: 0.3;
 }
 
 .cover-title-center {
@@ -43,93 +68,155 @@
 }
 
 .description {
+  position: relative; /*для затемнения*/
+  z-index: 1;         /*для затемнения*/
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  margin-top: 106px;
   font-size: 22px;
+  /*letter-spacing: 0.9;*/
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.button {
+  border: 1px solid #fff;
+  padding: 12px 32px 11px 31px;
+  color: #fff;
+  /* font-size: 22px;*/
+  text-transform: uppercase;
+  background-color: transparent;
 }
 
 .lots {
   margin: 180px 24px 120px;
 }
 
-.lots-title{
-  font-size: 40px;
-  font-weight: bold;
+.title-lots{
+  margin-bottom: 27px;
+  margin-left: 40px;
 }
 
-.lot-list{
+.lot-list {
   display: flex;
   justify-content: space-around;
-  list-style-type: none;
-  color: #fff;
   gap: 25px;
+  color: #fff;
+  list-style-type: none; /*убираю маркировку списка*/
 }
 
-.lot{
+.lot {
+  position: relative; /*для затемнения*/
   width: 334px;
   height: 596px;
-  background-position: center;
   background-color: #000;
+  background-position: center;
   background-size: 596px auto;
-  padding: 48px 40px;
 }
 
-.lot-first{
- background-image: url(/images/card-lot-01.jpg);
+.lot-first {
+  background-image: url(/images/card-lot-01.jpg);
 }
 
-.lot-two{
+.lot-two {
   background-image: url(/images/card-lot-02.jpg);
 }
 
-.lot-tree{
+.lot-tree {
   background-image: url(/images/card-lot-03.jpg);
 }
 
-.lot-title{
-  text-transform: uppercase;
+.card{
+  position: absolute; /* форматирование текста */ /* для затемнения */
+  z-index: 1;         /* для затемнения */
+  line-height: 120%;
+  padding: 48px 40px;
+  /* форматирование текста */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  inset: 0;  
+  
+}
+
+.lot-title {
   font-weight: bold;
   font-size: 22px;
+  text-decoration: underline;
+  text-transform: uppercase;
+  line-height: 120%;
 }
 
-.lot-text{
+.lot-text {
   font-size: 20px;
-}
-
-.about {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  grid-template-rows: 1fr 1fr;
-}
-
-.header-img {
-  width: 100px;
+  line-height: 120%;
 }
 
 .look-more {
   display: inline-block;
   margin: 30px 0 0 40px;
   color: black;
+  font-size: 20px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: repeat(2, auto);
+  grid-template-areas:
+    "logo-column about-column-title"
+    ". about-column-text";
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.logo-column {
+  grid-area: "logo-column";
+}
+
+.logo-radius{
+  width: 240px;
+  height: 240px; 
+  border-radius: 50%; /* превращаю секцию в круг */
+  background-color: #000;
+}
+
+.logo-w {
+  width: 148px;
+
+}
+
+.about-column {
+  /*grid-area: "about-column";*/
+}
+
+.about-column-title {
+  grid-area: "about-column-title";
+}
+
+.about-column-texr {
+  grid-area: "about-column-text";
 }
 
 .footer {
   display: grid;
   grid-template-columns: repeat(3, 1fg);
   grid-template-areas: "address-footer footer-menu socials";
-  font-size: 18px;
   padding: 0 50px 82px 50px;
+  font-size: 18px;
 }
 
-.address-footer{
-grid-area: "address-footer";
+.address-footer {
+  grid-area: "address-footer";
 }
 
-.footer-menu{
+.footer-menu {
   display: flex;
   grid-area: "footer-menu";
 }
 
-.socials{
+.socials {
   grid-area: "socials";
   width: 48px;
 }
