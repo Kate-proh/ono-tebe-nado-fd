@@ -4,34 +4,76 @@
   text-transform: uppercase;
 }
 
+/*ЗАГОЛОВОК*/
+
 .header {
-  display: grid;
-  grid-template-columns: repeat(4, 1fg);
-  grid-template-areas: "header-menu header-menu header-logo address-header";
-  padding: 92px 50px 96px 50px;
+  width: 1100px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 95px 50px 100px 50px;
+  color: #000;
   font-size: 18px;
 }
 
-.header-menu {
-  grid-area: "header-menu";
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-transform: lowercase;
+}
+
+.nav-menu {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.nav-menu-first{
+  text-decoration: none;
+}
+
+.nav-dot { 
+  /*кружочки в меню*/
+  width: 6px;
+  height: 6px;
+  border: 1px solid #111;
+  border-radius: 50%;
+  flex: none;
 }
 
 .header-logo {
-  grid-area: "header-logo";
   width: 148px;
-}
-
-.address-header {
-  grid-area: "address-header";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .header-img {
-  width: 100px;
+  width: 130px;
+  display: block;
 }
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  line-height: 24.3px;
+  width: 240px;
+  font-style: normal;
+  
+}
+
+.contact-head {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/*ОБЛОЖКА*/
 
 .cover {
   position: relative; /*для затемнения*/
-  padding: 146px 50px 50px 50px;
+  padding: 165px 50px 50px 50px;
   color: #fff;
   text-transform: uppercase;
   background-color: #000;
@@ -46,7 +88,7 @@
   bottom: 0; 
   left: 0; 
   z-index: 0;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0, 0, 0, 0.6);
 }
 
 .cover-title {
@@ -56,15 +98,18 @@
   font-weight: bold;
   font-size: 100px;
   line-height: 115%;
-  letter-spacing: 0.3;
+  letter-spacing: 30%;
+  margin: 0;
 }
 
 .cover-title-center {
   text-align: center;
+  margin-top: 20px;
 }
 
 .cover-title-right {
   text-align: right;
+  margin-top: 20px;
 }
 
 .description {
@@ -75,19 +120,21 @@
   align-items: center;
   margin-top: 106px;
   font-size: 22px;
-  /*letter-spacing: 0.9;*/
+  word-spacing: 18px; /*Расстояние между словами*/
   line-height: 28px;
   text-transform: uppercase;
+  margin-top: 106px;
 }
 
 .button {
   border: 1px solid #fff;
   padding: 12px 32px 11px 31px;
   color: #fff;
-  /* font-size: 22px;*/
   text-transform: uppercase;
-  background-color: transparent;
+  background-color: transparent; /*Делает фон кнопки прозрачным*/
 }
+
+/*ЛОТЫ*/
 
 .lots {
   margin: 180px 24px 120px;
@@ -128,7 +175,7 @@
 }
 
 .card{
-  position: absolute; /* форматирование текста */ /* для затемнения */
+  position: absolute; /* форматирование текста */
   z-index: 1;         /* для затемнения */
   line-height: 120%;
   padding: 48px 40px;
@@ -160,22 +207,28 @@
   font-size: 20px;
 }
 
+/*ОБ АУКЦИОНЕ*/
+
 .about {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 300px auto;
   grid-template-rows: repeat(2, auto);
   grid-template-areas:
     "logo-column about-column-title"
     ". about-column-text";
   font-size: 20px;
   line-height: 24px;
+  margin: 0 24px;
 }
 
 .logo-column {
   grid-area: "logo-column";
+  justify-self: center;
+  padding: 35px 72px auto 47px;
+  width: 240px;
 }
 
-.logo-radius{
+.logo-radius{ /*черный круг под белым логотипом*/
   width: 240px;
   height: 240px; 
   border-radius: 50%; /* превращаю секцию в круг */
@@ -184,6 +237,7 @@
 
 .logo-w {
   width: 148px;
+  height: 114px;
 
 }
 
@@ -198,6 +252,8 @@
 .about-column-texr {
   grid-area: "about-column-text";
 }
+
+/*ПОДВАЛ*/
 
 .footer {
   display: grid;

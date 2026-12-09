@@ -11,31 +11,36 @@
   </head>
   <body>
     <header class="header">
-      <nav class="header-menu">
-        <a>главная</a>
-        <a href="#lots">посмотреть лоты</a>
-        <a href="#about">об аукционе</a>
+      <nav class="nav">
+        <a class="nav-menu-first">Главная</a>
+        <span class="nav-dot"></span><!--Кружочки между пунктами меню-->
+        <a class="nav-menu" href="#lots">Посмотреть лоты</a>
+        <span class="nav-dot"></span>
+        <a class="nav-menu" href="#about">Об аукционе</a>
       </nav>
       <a class="header-logo"
         ><img src="/images/logo-black.svg" alt="Логотип" class="header-img"
       /></a>
-      <address class="address-header">
-        <a
-          >+9 999 555 5555 info@sobaka.ge наб. Принсенграхт 263- 265,
-          Амстердам</a
+      <address class="contacts">
+        <a class="contact-head" href="tel:+79995555555">+9 999 555 5555</a
+        >
+        <a class="contact-head" href="mailto:info@sobaka.ge">info@sobaka.ge</a
+        >
+        <span class="contact-addr"
+          >наб. Принсенграхт 263-265, Амстердам</span
         >
       </address>
     </header>
     <main>
       <section class="cover">
-        <div class="overlay"></div>
+        <div class="overlay"></div> <!--контейнер для затемнения фона-->
         <h1 class="cover-title">
           <span class="cover-title cover-title-left">оно</span>
           <span class="cover-title cover-title-center">тебе</span>
           <span class="cover-title cover-title-right">надо</span>
         </h1>
         <div class="description">
-          <p>Аукцион вещей, вкоторые никто не верил</p>
+          <p>Аукцион вещей, в которые никто не верил</p>
           <button class="button">Сделать ставку</button>
         </div>
       </section>
