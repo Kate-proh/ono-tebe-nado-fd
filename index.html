@@ -11,50 +11,50 @@
   </head>
   <body>
     <header class="header">
-      <nav class="nav">
-        <a class="nav-menu-first">Главная</a>
-        <span class="nav-dot"></span><!--Кружочки между пунктами меню-->
-        <a class="nav-menu" href="#lots">Посмотреть лоты</a>
-        <span class="nav-dot"></span>
-        <a class="nav-menu" href="#about">Об аукционе</a>
+      <nav class="header__menu">
+        <ul class="header__links-list"></ul>
+        <li><a class="header__link_active header__links-list-item_no-bullit" href="#0">Главная</a></li>
+        <li>
+          <a class="header__links-list-item" href="#lots">Посмотреть лоты</a>
+        </li>
+        <li>
+          <a class="header__links-list-item" href="#about">Об аукционе</a>
+        </li>
       </nav>
       <a class="header-logo"
-        ><img src="/images/logo-black.svg" alt="Логотип" class="header-img"
+        ><img src="/images/logo-black.svg" alt="Логотип" class="header__logo-image"
       /></a>
-      <address class="contacts">
-        <a class="contact-head" href="tel:+79995555555">+9 999 555 5555</a
-        >
-        <a class="contact-head" href="mailto:info@sobaka.ge">info@sobaka.ge</a
-        >
-        <span class="contact-addr"
-          >наб. Принсенграхт 263-265, Амстердам</span
-        >
+      <address class="address">
+        <a class="header__address" href="tel:+79995555555">+9 999 555 5555</a>
+        <a class="header__address" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <span>наб. Принсенграхт 263-265, Амстердам</span>
       </address>
     </header>
     <main>
       <section class="cover">
-        <div class="overlay"></div> <!--контейнер для затемнения фона-->
-        <h1 class="cover-title">
-          <span class="cover-title cover-title-left">оно</span>
-          <span class="cover-title cover-title-center">тебе</span>
-          <span class="cover-title cover-title-right">надо</span>
+        <div class="overlay"></div>
+        <!--контейнер для затемнения фона-->
+        <h1 class="aligned-text">
+          <span class="aligned-text aligned-text_left">оно</span>
+          <span class="aligned-text aligned-text_center">тебе</span>
+          <span class="aligned-text aligned-text_right">надо</span>
         </h1>
-        <div class="description">
-          <p>Аукцион вещей, в которые никто не верил</p>
-          <button class="button">Сделать ставку</button>
+        <div class="cover__description">
+          <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
+          <button class="bet-button">Сделать ставку</button>
         </div>
       </section>
       <section class="lots" id="lots">
-        <h2 class="title title-lots">Лоты</h2>
-        <ul class="lot-list">
-          <li class="lot lot-first">
+        <h2 class="title lots__heading">Лоты</h2>
+        <ul class="lots__card-list">
+          <li class="lots__card-list-item">
             <div class="overlay"></div>
-            <a href="#0">
-              <article class="card lot-card">
-                <h3 class="lot-title">
+            <a href="#0" class="card-link">
+              <article class="card" card_type_film>
+                <h3 class="card__title">
                   Фильм режиссёра, который бросил киношколу
                 </h3>
-                <p class="lot-text">
+                <p class="card__text">
                   Не просто бросил, а ушёл с первой лекции. Какой была бы ваша
                   ставка, если бы вы не знали, что режиссёр — Пол Томас
                   Андерсон?
@@ -62,14 +62,14 @@
               </article>
             </a>
           </li>
-          <li class="lot lot-two">
+          <li class="lots__card-list-item">
             <div class="overlay"></div>
-            <a href="#0">
-              <article class="card">
-                <h3 class="lot-title">
+            <a href="#0" class="card-link">
+              <article class="card card_type_book">
+                <h3 class="card__title">
                   Книга, где описан один скучный день из жизни рекламного агента
                 </h3>
-                <p class="lot-text">
+                <p class="card__text">
                   Объёмом почти в тысячу страниц. Иногда без знаков препинания и
                   с переходами на древнеанглийский. В ней одновременно
                   рассказывается о 16 июня 1904 года и об истории литературы,
@@ -80,14 +80,14 @@
               </article>
             </a>
           </li>
-          <li class="lot lot-tree">
+          <li class="lots__card-list-item">
             <div class="overlay"></div>
-            <a href="#0">
-              <article class="card">
-                <h3 class="lot-title">
+            <a href="#0" class="card-link">
+              <article class="card card_type_picture">
+                <h3 class="card__title">
                   Картина, которую повторит даже 5-летний сын маминой подруги
                 </h3>
-                <p class="lot-text">
+                <p class="card__text">
                   Ну действительно, там линия, тут кружочек, а здесь и вовсе
                   что-то похожее на инфузорию-туфельку. Никаких полей, лесов,
                   котиков... Сколько бы вы на такое поставили, если бы не знали,
@@ -97,17 +97,17 @@
             </a>
           </li>
         </ul>
-        <a href="#0" class="look-more">посмотреть больше</a>
+        <a href="#0" class="lots__look-more-link">посмотреть больше</a>
       </section>
       <section class="about" id="about">
         <section class="logo-column">
-          <span class="logo-radius">
-            <img src="/images/logo-white.svg" alt="Логотип" class="logo-w"
-          /></span>
+          <div class="logo-radius">
+            <img src="/images/logo-white.svg" alt="Логотип" class="about__logo-image"
+          /></div>
         </section>
         <section class="about-column">
-          <h2 class="title about-column-title">Об аукционе</h2>
-          <div class="about-column-text">
+          <h2 class="title about__title">Об аукционе</h2>
+          <div class="about__text">
             <p>
               Здесь вы не встретите очередное пафосное собрание невероятно
               дорогого антиквариата. Наши лоты вообще не должны были попасть ни
@@ -129,30 +129,44 @@
       </section>
     </main>
     <footer class="footer">
-      <address class="address-footer">
-        <a>
-          +9 999 555 5555 info@sobaka.ge наб. Принсенграхт 263- 265, Амстердам
-        </a>
+      <address class="address">
+        <a class="header__address" href="tel:+79995555555">+9 999 555 5555</a>
+        <a class="header__address" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <span>наб. Принсенграхт 263-265, Амстердам</span>
       </address>
-      <nav class="footer-menu">
-        <a>главная</a>
-        <a href="#lots">посмотреть лоты</a>
-        <a href="#about">об аукционе</a>
+      <nav class="footer__menu">
+        <ul class="footer__menu-list"></ul>
+        <li class="footer__menu-list-item">
+          <a class="footer__menu-link footer__menu-link_active" href="#0">Главная</a></li>
+        <li class="footer__menu-list-item">
+          <a class="footer__menu-link" href="#lots">Посмотреть лоты</a>
+        </li>
+        <li class="footer__menu-list-item">
+          <a class="footer__menu-link" href="#about">Об аукционе</a>
+        </li>
       </nav>
       <div>
-        <a href="#0">
-          <img src="/images/yt.svg" alt="ссылка на YouTube" class="socials" />
-        </a>
-        <a href="#0">
-          <img src="/images/vk.svg" alt="ссылка на vk" class="socials" />
-        </a>
-        <a href="#0">
+        <ul class="footer__social-list">
+        <li class="footer__social-list-item"><a href="#0" class="footer__social-link">
+          <img 
+          src="/images/yt.svg" 
+          alt="ссылка на YouTube" 
+          class="footer__social-icon" />
+        </a></li>
+        <li class="footer__social-list-item"><a href="#0" class="footer__social-link">
+          <img 
+          src="/images/vk.svg" 
+          alt="ссылка на vk" 
+          class="footer__social-icon" />
+        </a></li>
+        <li class="footer__social-list-item"><a href="#0" class="footer__social-link">
           <img
             src="/images/pinterest.svg"
             alt="ссылка на pinterest"
-            class="socials"
+            class="footer__social-icon"
           />
-        </a>
+        </a></li>
+      </ul>
       </div>
     </footer>
   </body>
