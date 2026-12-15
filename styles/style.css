@@ -28,20 +28,20 @@
   list-style-type: none;
 }
 
-.header__links-list-item{
+.header__links-list-item {
   list-style-type: circle;
 }
 
-.header__links-list-item_no-bullit{
+.header__links-list-item_no-bullit {
   list-style-type: none;
 }
 
-.header__link{
+.header__link {
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
 
-.header__link_active{
+.header__link_active {
   text-decoration: none;
 }
 
@@ -62,7 +62,7 @@
   line-height: 24.4px;
 }
 
-.header__address-end{
+.header__address-end {
   justify-self: end;
 }
 
@@ -87,9 +87,9 @@
 .overlay { /* Затемнение */
   position: absolute;
   top: 0;
-  right: 0; 
-  bottom: 0; 
-  left: 0; 
+  right: 0;
+  bottom: 0;
+  left: 0;
   z-index: 0;
   background: rgba(0, 0, 0, 0.6);
 }
@@ -143,7 +143,7 @@
   margin: 184px 24px 120px;
 }
 
-.lots__heading{
+.lots__heading {
   margin: 0 0 29px 40px;
 }
 
@@ -163,14 +163,14 @@
   background-color: #000;
 }
 
-.card-link{
+.card-link {
   width: 100%;
 }
 
-.card{ 
+.card { 
   /* форматирование текста */
   position: absolute;
-  inset: 0; 
+  inset: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -236,7 +236,7 @@
 .logo-column {
   justify-self: center;
   width: 240px;
-  height: 240px; 
+  height: 240px;
   border-radius: 50%; /* превращаю секцию в круг */
   padding: 64px 46px;
   background-color: #000;
@@ -248,7 +248,7 @@
 
 .about-column {
   display: grid;
-  grid-template-rows: 247px 1fr;  
+  grid-template-rows: 247px 1fr;
   padding-left: 26px;
 }
 
@@ -286,26 +286,26 @@
   text-transform: lowercase;
 }
 
-.footer__menu-list-item{
+.footer__menu-list-item {
   list-style-type: none;
 }
 
-.footer__menu-link{
+.footer__menu-link {
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
 
-.footer__menu-link_active{
+.footer__menu-link_active {
   text-decoration: none;
 }
 
-.footer__social-list{
+.footer__social-list {
   display: flex;
   justify-content: flex-end;
   gap: 48px;
 }
 
-.footer__social-list-item{
+.footer__social-list-item {
   list-style-type: none;
 }
 
