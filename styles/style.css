@@ -1,6 +1,7 @@
 .title {
   font-weight: bold;
   font-size: 40px;
+  line-height: 100%;
   text-transform: uppercase;
 }
 
@@ -10,30 +11,34 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items:center;
-  padding: 95px 50px 100px 50px;
+  padding: 91px 50px 96px 50px;
   color: #000;
   font-size: 18px;
+  background-color: #fff;
 }
 
 .header__menu {
-  display: flex;
-  align-items: center;
-  gap: 20px;
   text-transform: lowercase;
 }
 
 .header__links-list {
-  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style-type: none;
 }
 
 .header__links-list-item{
-  list-style: circle;
-  text-underline-offset: 4px;
-  text-decoration-thickness: 1px;
+  list-style-type: circle;
 }
 
 .header__links-list-item_no-bullit{
-  list-style: none;
+  list-style-type: none;
+}
+
+.header__link{
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
 .header__link_active{
@@ -41,7 +46,7 @@
 }
 
 .header-logo {
-  width: 148px;
+  width: 138px;
 }
 
 .header__logo-image {
@@ -52,9 +57,12 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  line-height: 24.3px;
   max-width: 240px;
   font-style: normal;
+  line-height: 24.4px;
+}
+
+.header__address-end{
   justify-self: end;
 }
 
@@ -66,14 +74,14 @@
 /*ОБЛОЖКА*/
 
 .cover {
-  min-height:757px;
-
   position: relative; /*для затемнения*/
+  min-height:757px;
   padding: 165px 50px 50px 50px;
   color: #fff;
   text-transform: uppercase;
   background-color: #000;
   background-image: url(/images/cover.jpg);
+  background-size: cover;
 }
 
 .overlay { /* Затемнение */
@@ -90,21 +98,23 @@
   position: relative; /*для затемнения*/
   z-index: 1;         /*для затемнения*/
   display: block;
+  margin: 0;
   font-weight: bold;
   font-size: 100px;
   line-height: 115%;
-  letter-spacing: 30%;
-  margin: 0;
+  letter-spacing: 30px;
 }
 
 .aligned-text_center {
-  text-align: center;
+  left: 15px;
   margin-top: 20px;
+  text-align: center;
 }
 
 .aligned-text_right {
-  text-align: right;
+  left: 30px;
   margin-top: 20px;
+  text-align: right;
 }
 
 .cover__description {
@@ -115,15 +125,13 @@
   align-items: center;
   margin-top: 106px;
   font-size: 22px;
-  word-spacing: 18px; /*Расстояние между словами*/
   line-height: 28px;
-  text-transform: uppercase;
-  margin-top: 106px;
+  word-spacing: 19px; /*Расстояние между словами*/
 }
 
 .bet-button {
   border: 1px solid #fff;
-  padding: 12px 32px 11px 31px;
+  padding: 12px 32px 10px 31px;
   color: #fff;
   text-transform: uppercase;
   background-color: transparent; /*Делает фон кнопки прозрачным*/
@@ -132,16 +140,16 @@
 /*ЛОТЫ*/
 
 .lots {
-  margin: 180px 24px 120px;
+  margin: 184px 24px 120px;
 }
 
 .lots__heading{
-  margin-bottom: 27px;
-  margin-left: 40px;
+  margin: 0 0 29px 40px;
 }
 
 .lots__card-list {
   display: flex;
+  flex-wrap: wrap; /*если добавятся карточки будет перенос*/
   justify-content: space-around;
   gap: 25px;
   color: #fff;
@@ -152,28 +160,26 @@
   position: relative; /*для затемнения*/
   width: 334px;
   height: 596px;
-  background-size: cover;
   background-color: #000;
-  background-position: center;
-  background-size: 596px auto;
 }
 
 .card-link{
   width: 100%;
 }
 
-.card{
-  position: absolute; /* форматирование текста */
-  z-index: 1;         /* для затемнения */
-  line-height: 120%;
-  padding: 48px 40px;
-  width: 100%;
+.card{ 
   /* форматирование текста */
+  position: absolute;
+  inset: 0; 
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  inset: 0; 
-  gap: 25px;  
+  gap: 25px;
+  width: 100%;
+  padding: 48px 40px;
+  line-height: 120%;
+  background-position: center;
+  background-size: cover;
 }
 
 .card_type_film {
@@ -189,16 +195,23 @@
 }
 
 .card__title {
+  z-index: 1; /* для затемнения */
   font-weight: bold;
   font-size: 22px;
-  text-decoration: underline;
-  text-transform: uppercase;
   line-height: 120%;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  text-transform: uppercase;
 }
 
 .card__text {
+  z-index: 1; /* для затемнения */
+  /*если блок переполнится, появится многоточие*/
+  overflow: hidden;
   font-size: 20px;
   line-height: 120%;
+  text-overflow: ellipsis;
 }
 
 .lots__look-more-link {
@@ -206,63 +219,94 @@
   margin: 30px 0 0 40px;
   color: black;
   font-size: 20px;
+  text-underline-offset: 4px;
 }
 
 /*ОБ АУКЦИОНЕ*/
 
 .about {
   display: grid;
-  grid-template-columns: 304px auto;
-  grid-template-rows: repeat(2, auto);
-  grid-template-areas:
-    "logo-column about-column-title"
-    ". about-column-text";
-  font-size: 20px;
-  line-height: 24px;
+  grid-template-columns: 334px 1fr;
   margin: 0 24px;
+  padding-top: 35px;
+  background-color: #fff;
+  
 }
 
 .logo-column {
-  grid-area: "logo-column";
   justify-self: center;
-  padding: 35px 72px auto 47px;
-  width: 240px;
-}
-
-.logo-radius{ /*черный круг под белым логотипом*/
   width: 240px;
   height: 240px; 
   border-radius: 50%; /* превращаю секцию в круг */
+  padding: 64px 46px;
   background-color: #000;
 }
 
 .about__logo-image {
-  
-
+  width: 148px;
 }
 
 .about-column {
-  /*grid-area: "about-column";*/
+  display: grid;
+  grid-template-rows: 247px 1fr;  
+  padding-left: 26px;
 }
 
 .about__title {
-  grid-area: "about-column-title";
+  align-self: center;
 }
 
 .about__text {
-  grid-area: "about-column-text";
-  gap: 24px;
+ display: flex;
+ flex-direction: column;
+ gap: 24px;
+ font-size: 20px;
+ line-height: 24px;
 }
 
 /*ПОДВАЛ*/
 
 .footer {
+  display: grid;
+  grid-template-columns: 1fr 168px 1fr;
+  justify-content: space-between;
+  margin-top: 180px;
   padding: 0 50px 82px 50px;
+  padding-top: 1px;
+  color: #000;
   font-size: 18px;
+  background-color: #fff;
 }
 
 .footer__menu {
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 21px;
+  text-transform: lowercase;
+}
+
+.footer__menu-list-item{
+  list-style-type: none;
+}
+
+.footer__menu-link{
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.footer__menu-link_active{
+  text-decoration: none;
+}
+
+.footer__social-list{
+  display: flex;
+  justify-content: flex-end;
+  gap: 48px;
+}
+
+.footer__social-list-item{
+  list-style-type: none;
 }
 
 .footer__social-icon {
