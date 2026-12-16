@@ -167,7 +167,7 @@
   text-decoration: none;
 }
 
-.card { 
+.card {
   inset: 0;
   display: flex;
   flex-direction: column;
